@@ -1,0 +1,21 @@
+# Godot 4
+.godot/
+/android/
+*.translation
+
+# .NET / C#
+.mono/
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+.idea/
+
+# Exported builds (attach these to a GitHub Release instead of committing them)
+build/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

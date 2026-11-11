@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+*.cs text diff=csharp
+*.png binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.gif binary
